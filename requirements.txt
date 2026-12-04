@@ -1,0 +1,12 @@
+# Data preparation, analysis and charts (notebook and dashboard)
+pandas>=2.2
+numpy>=1.26
+matplotlib>=3.8
+seaborn>=0.13
+
+# Interactive dashboard (app.py)
+streamlit>=1.35
+
+# Running the notebook and the code-review linter locally
+notebook>=7.0
+flake8>=7.0

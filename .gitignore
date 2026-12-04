@@ -1,0 +1,13 @@
+# Virtual environment and Python caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Jupyter and Streamlit working files
+.ipynb_checkpoints/
+.streamlit/secrets.toml
+
+# Operating-system files
+.DS_Store
+Thumbs.db
