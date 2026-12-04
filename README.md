@@ -5,7 +5,7 @@
 
 ## Purpose
 
-A junior data analyst project for the planning team of a fictional
+A data analyst project for the planning team of a
 healthcare insurance organisation. It prepares the Kaggle Healthcare
 Insurance dataset and explores how recorded medical insurance charges vary
 with smoking status, age, BMI and region. Findings describe associations in
