@@ -1,0 +1,10 @@
+step,action,reason,rows or values affected
+5.1,"Trimmed spaces and lower-cased sex, smoker and region",Keeps each group under one spelling; protects future downloads,0
+5.2,Checked data types; no conversion needed,Numbers were read as numbers and labels as text,0
+5.3,No imputation,"There are no missing values, so filling gaps would only add made-up data",0
+5.4,Added possible_duplicate flag to the second copy of the repeated row; no rows removed,"No ID column, so the rows may be different people; leaving the row out changes the mean by less than 0.1%",1
+5.5,Added high_charge_flag (charges above Q3 + 1.5 x IQR),Marks unusual charges for review without deleting valid records,139
+5.6,Added smoking_status (Smoker / Non-smoker),"Readable labels for tables, charts and the dashboard",1338
+5.6,"Added age_band (18-24, 25-34, 35-44, 45-54, 55-64)",Ten-year bands give groups of similar size for comparisons and filtering,1338
+5.6,Added bmi_category (NHS adult categories),Published thresholds rather than ones chosen to fit the data,1338
+5.7,No encoding of categorical fields,No model is built; groups use readable labels and correlations use numeric fields only,0
